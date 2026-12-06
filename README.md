@@ -11,5 +11,7 @@ This repository includes information about the past and coming releases. It has 
 
 ## Open Radar Data (ORD) API Service newsletters
 
-* []()
-* []()
+* [ORD API newsletter Oct 17, 2025](ORD_API_newsletters/ORD_API_newsletter_17102025_vs2.pdf)
+* [ORD API newsletter Dec 18, 2025](ORD_API_newsletters/ORD_API_newsletter_18122025_vs1.pdf)
+* [ORD API newsletter May 20, 2026](ORD_API_newsletters/ORD_API_newsletter_20052026_vs2.pdf)
+* [ORD API newsletter Dec 6, 2026](ORD_API_newsletters/ORD_API_newsletter_06122026.pdf)
